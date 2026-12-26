@@ -49,7 +49,7 @@ $$
   <img src="./assets/stack/unity.png" width="78" alt="Unity" title="Unity">
 </p>
 
----
+<hr>
 
 [![Nastaria · Villa rental management](./assets/nastaria.png)](https://github.com/kfozla/Nastaria)
 
