@@ -65,7 +65,7 @@ The API syncs iCal calendars, sends booking confirmations through Netgsm, and is
 
 [Read the budget logic](https://github.com/kfozla/api-kiralama/blob/main/Services/YapayZeka/AiSayac.cs) · `ASP.NET Core` `EF Core` `MySQL` `SignalR` `AWS`
 
-## 🕹️ Other projects
+## 🕹️ Other Interesting projects
 
 <p align="center">
   <a href="https://github.com/kfozla/Java_HTTP_Server"><img src="./assets/java-server.png" width="374" alt="Java HTTP Server · Java 21, Maven and JUnit"></a>
