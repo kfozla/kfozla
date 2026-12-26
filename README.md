@@ -59,13 +59,13 @@ I built **Nastaria** for villa rental agencies. When a question like this comes 
 
 I built the booking calendar, shared inbox, and an AI listing assistant. Paste a listing URL and the assistant drafts a villa profile. Agents can check the rates and blocked dates against the original listing before saving.
 
-· `Next.js` `React` `Tailwind CSS` `TanStack Query`
+`Next.js` `React` `Tailwind CSS` `TanStack Query`
 
-# [Nastaria · Rental API](https://github.com/kfozla/api-kiralama)
+#### [Nastaria · Rental API](https://github.com/kfozla/api-kiralama)
 
 The API syncs iCal calendars, sends booking confirmations through Netgsm, and issues e-Fatura and e-Arşiv invoices through NES. I also built a shared AI budget. Each request reserves its estimated cost up front so two requests can’t spend the same balance.
 
-· `ASP.NET Core` `EF Core` `MySQL` `SignalR` `AWS`
+`ASP.NET Core` `EF Core` `MySQL` `SignalR` `AWS`
 
 ## Other interesting projects
 
