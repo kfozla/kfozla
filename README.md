@@ -19,8 +19,9 @@ $$
 $$
 
 <p align="center">
+<hr>
   <strong>Things i use every other day (maybe once a year)</strong><br>
-  <hr>
+  
 </p>
 
 <p align="center">
