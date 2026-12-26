@@ -10,9 +10,9 @@ $$
 \color{cyan}{\textbf{Use my code however you wish.}}
 $$
 
-<p align="center">
-  Fork it, modify it, sell it, build a startup with it.
-</p>
+$$
+\color{cyan}{\textbf{Fork it, modify it, sell it, build a startup with it.}}
+$$
 
 I’m building **Nastaria** with **ASP.NET Core and React**. I work on both sides of a booking, from the MySQL query that finds an available villa to the calendar an agent uses to reserve it.
 
