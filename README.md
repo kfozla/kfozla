@@ -67,7 +67,12 @@ The API syncs iCal calendars, sends booking confirmations through Netgsm, and is
 
 `ASP.NET Core` `EF Core` `MySQL` `SignalR` `AWS`
 
-#### Other interesting projects
+<p align="center">
+  <strong>Other Interesting Projects</strong>
+  
+  <hr>
+
+</p>
 
 <p align="center">
   <a href="https://github.com/kfozla/Java_HTTP_Server"><img src="./assets/java-server.png" width="374" alt="Java HTTP Server · Java 21, Maven and JUnit"></a>
