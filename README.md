@@ -69,9 +69,6 @@ The API syncs iCal calendars, sends booking confirmations through Netgsm, and is
 
 <p align="center">
   <strong>Other Interesting Projects</strong>
-  
-  <hr>
-
 </p>
 
 <p align="center">
