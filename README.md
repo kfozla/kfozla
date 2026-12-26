@@ -14,7 +14,9 @@ $$
 \color{cyan}{\textbf{Fork it, modify it, sell it, build a startup with it.}}
 $$
 
-Building software by the people for the people that makes lives miserable for everyone.
+$$
+\color{orange}{\textbf{Building software by the people for the people that makes lives miserable for everyone.}}
+$$
 
 ## Things i use every other day (maybe once a year)
 
@@ -46,6 +48,7 @@ Building software by the people for the people that makes lives miserable for ev
   <img src="./assets/stack/junit.png" width="78" alt="JUnit" title="JUnit">
   <img src="./assets/stack/unity.png" width="78" alt="Unity" title="Unity">
 </p>
+<br></br>
 
 [![Nastaria · Villa rental management](./assets/nastaria.png)](https://github.com/kfozla/Nastaria)
 
