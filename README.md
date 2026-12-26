@@ -18,7 +18,7 @@ $$
 \color{orange}{\textbf{Building software by the people for the people that makes lives miserable for everyone.}}
 $$
 
-## Things i use every other day (maybe once a year)
+#### Things i use every other day (maybe once a year)
 
 <p align="center">
   <img src="./assets/stack/csharp.png" width="78" alt="C#" title="C#">
