@@ -6,7 +6,15 @@
   <a href="https://github.com/kfozla?tab=repositories"><img src="./assets/github.png" width="124" alt="All repositories"></a>
 </p>
 
-👋 **Hi, I’m Yusuf**, a computer engineer based in Türkiye. I’m building **Nastaria** with **ASP.NET Core and React**. I work on both sides of a booking, from the MySQL query that finds an available villa to the calendar an agent uses to reserve it.
+$$
+\color{cyan}{\textbf{Use my code however you wish.}}
+$$
+
+<p align="center">
+  Fork it, modify it, sell it, build a startup with it.
+</p>
+
+I’m building **Nastaria** with **ASP.NET Core and React**. I work on both sides of a booking, from the MySQL query that finds an available villa to the calendar an agent uses to reserve it.
 
 ## 🧰 My toolkit
 
