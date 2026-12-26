@@ -48,6 +48,7 @@ $$
   <img src="./assets/stack/junit.png" width="78" alt="JUnit" title="JUnit">
   <img src="./assets/stack/unity.png" width="78" alt="Unity" title="Unity">
 </p>
+
 ---
 
 [![Nastaria · Villa rental management](./assets/nastaria.png)](https://github.com/kfozla/Nastaria)
