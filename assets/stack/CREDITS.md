@@ -1,0 +1,1 @@
+The technology tiles and GitHub button use icons from [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0), distributed under the [MIT license](./LICENSE.txt). Some colors were adapted for contrast. The logos and trademarks belong to their respective owners.
