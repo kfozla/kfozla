@@ -18,9 +18,9 @@ $$
 \color{orange}{\textbf{Building software by the people for the people that makes lives miserable for everyone.}}
 $$
 
-<p>
+<p align="center">
   <hr>
-  <strong align="center">Things i use every other day (maybe once a year)</strong><br>
+  <strong>Things i use every other day (maybe once a year)</strong><br>
 </p>
 
 <p align="center">
