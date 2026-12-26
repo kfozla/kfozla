@@ -48,7 +48,7 @@ $$
   <img src="./assets/stack/junit.png" width="78" alt="JUnit" title="JUnit">
   <img src="./assets/stack/unity.png" width="78" alt="Unity" title="Unity">
 </p>
-<br></br>
+---
 
 [![Nastaria · Villa rental management](./assets/nastaria.png)](https://github.com/kfozla/Nastaria)
 
@@ -60,7 +60,7 @@ I built the booking calendar, shared inbox, and an AI listing assistant. Paste a
 
 · `Next.js` `React` `Tailwind CSS` `TanStack Query`
 
-## [Nastaria · Rental API](https://github.com/kfozla/api-kiralama)
+# [Nastaria · Rental API](https://github.com/kfozla/api-kiralama)
 
 The API syncs iCal calendars, sends booking confirmations through Netgsm, and issues e-Fatura and e-Arşiv invoices through NES. I also built a shared AI budget. Each request reserves its estimated cost up front so two requests can’t spend the same balance.
 
