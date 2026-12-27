@@ -56,7 +56,7 @@ $$
 
 [![Nastaria · Villa rental management](./assets/nastaria.png)](https://github.com/kfozla/Nastaria)
 
-> “Multi million SaaS they said”
+> “Multi million dollar SaaS they said”
 
 I built **Nastaria** for villa rental agencies. When a question like this comes in over WhatsApp or Instagram, an agent can check availability, shortlist villas, and send the guest one link. Once the guest books, the team can track its commission and issue an invoice.
 
